@@ -1,8 +1,9 @@
-# Productivity Tracker Mobile App
+# overview
+# Mobile App CSE310
 
 A comprehensive personal productivity mobile app built with React Native and Expo. Track tasks, set reminders, and analyze your productivity trends.
 
-## Features
+[ Software Demo Video](https://vimeo.com/1155564632/35f7e018e3?share=copy&fl=sv&fe=ci)
 
 ### 📋 Task Management
 - **Create, read, update, and delete tasks** with ease
@@ -214,5 +215,8 @@ This project is open source and available for personal use.
 For issues or suggestions, please create an issue in the project repository.
 
 ---
+
+# Useful website link
+[https://www.example.com](https://www.example.com)
 
 **Built with ❤️ using React Native and Expo**
